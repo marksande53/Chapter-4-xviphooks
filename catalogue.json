@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "provider": {
+    "id": "marksande53.xviphooks",
+    "name": "Chapter 4 xVIPHooks",
+    "description": "Tested xVIPHook configs by marksande53.",
+    "author": "marksande53",
+    "website": "https://github.com/marksande53/Chapter-4-xviphooks"
+  },
+  "configs": [
+    {
+      "id": "colornote-notepad-notes-premium",
+      "name": "ColorNote Notepad Notes Premium (v4.9.4)",
+      "description": "Unlocks ColorNote Premium subscription features on v4.9.4, including AI writing assistant & grammar checker, checklist item generation, and premium formatting/organization tools.",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/marksande53/Chapter-4-xviphooks/main/colornote%20premium.json",
+      "apps": [
+        {
+          "packageName": "com.socialnmobile.dictapps.notepad.color.note",
+          "name": "ColorNote Notepad Notes"
+        }
+      ]
+    }
+  ]
+}
