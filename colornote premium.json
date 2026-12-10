@@ -1,0 +1,22 @@
+{
+  "packages": [
+    "com.socialnmobile.dictapps.notepad.color.note"
+  ],
+  "config": {
+    "methods": [
+      {
+        "name": "premium",
+        "action": "RETURN_TRUE",
+        "matcher": {
+          "definingClass": "Lsm/cc/y;",
+          "name": "i",
+          "returns": "Z",
+          "accessFlags": [
+            "PUBLIC"
+          ],
+          "methodMatchSelect": "first"
+        }
+      }
+    ]
+  }
+}
